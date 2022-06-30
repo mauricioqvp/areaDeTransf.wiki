@@ -5,6 +5,7 @@ Esta é uma aplicação oferece ao usuário um conjunto de frases armazenadas em
 
 ### Recursos:
 1- Copiar o conteúdo do card para a área de transferência
+
 2- Possibilidade de salvar (update) o conteúdo do card para o banco de dados.
 
 
