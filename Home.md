@@ -1,5 +1,3 @@
-Welcome to the areaDeTransf wiki!
-
 ## Descrição da ferramenta
 Esta é uma aplicação oferece ao usuário um conjunto de frases armazenadas em um banco de dados, que possam ser transferidos para a área de transferencia do Windows para ser colocado no WhatsApp. Ou seja, a ferramenta deve ser utilizada em conjunto com o WhatsApp copiando desta aplicação para a área de transferência e para o WhatsApp.
 
