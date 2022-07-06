@@ -2,6 +2,8 @@
 
 D:\softwareMauricio\reactJS\areaDeTransfer
 
+Back-end com **FireBase**
+
 **Nota 1:**
 O projeto chegou a um impasse devido ao fato de Nao ter sido criado preparado com o template typescript (não sei como implantar esta parte depois de iniciado o projeto)
 
