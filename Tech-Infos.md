@@ -14,3 +14,8 @@ Optamos por implantar o banco de dados FireBase neste projeto e utilizar o Srpin
 ***
 
 O firebase foi configurado em 'test mode' quer dizer, não requer login e senha para ser acessado
+
+Boa referência para Firebase:
+
+C:\Cursos\CursosUdemy\ReactJs-Udemy\JavaScript\app01\src\Pages\AddDados
+
