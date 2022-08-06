@@ -19,7 +19,7 @@ Boa referência para Firebase:
 
 C:\Cursos\CursosUdemy\ReactJs-Udemy\JavaScript\app01\src\Pages\AddDados
 
-*** Algoritmo a ser utilizado ***
+**Algoritmo a ser utilizado**
 - Já tenho o recurso que INSERE o conteúdo de uma variável na área da transferência
 - Terei que colocar TODOS os dados na memória. Especialmente o TEXTO e o índice do texto
 - Quando o botão 'Copiar' for clicado, o índice deve ser enviado para a função que efetuará a cópia
