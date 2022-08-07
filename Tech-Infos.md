@@ -23,5 +23,8 @@ C:\Cursos\CursosUdemy\ReactJs-Udemy\JavaScript\app01\src\Pages\AddDados
 - Já tenho o recurso que INSERE o conteúdo de uma variável na área da transferência (CopyTeste)
 - Quando o botão 'Copiar' for clicado, o índice deve ser enviado para a função que efetuará a cópia
 - A função receberá o índice, utilizará a API de área de transferência para copiar o texto para AT do Windows
+**Atualizar contador de usos**
+- A cada utilização (cópia), faremos um acesso a disco no registro com Id informado e o campo qtdUsos deve ser incrementado
+- 
 
 
