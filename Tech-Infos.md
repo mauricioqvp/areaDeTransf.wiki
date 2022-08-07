@@ -26,5 +26,7 @@ C:\Cursos\CursosUdemy\ReactJs-Udemy\JavaScript\app01\src\Pages\AddDados
 **Atualizar contador de usos**
 - A cada utilização (cópia), faremos um acesso a disco no registro com Id informado e o campo qtdUsos deve ser incrementado
 - 
+**Algoritmo de ordenação***
+https://stackoverflow.com/questions/1129216/sort-array-of-objects-by-string-property-value
 
 
