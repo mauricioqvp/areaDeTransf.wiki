@@ -1,0 +1,5 @@
+- Colocar as Categorias à vista
+- Diferenciar os cards por Categorias com Cores
+- Oferecer um recurso para filtrar por Categorias
+- Implementar outro padrão de cores, à escolha do usuário
+- 
