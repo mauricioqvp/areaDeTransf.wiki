@@ -2,4 +2,6 @@
 - Diferenciar os cards por Categorias com Cores
 - Oferecer um recurso para filtrar por Categorias
 - Implementar outro padrão de cores, à escolha do usuário
+- Implementar um Login (apenas para treino - o banco de dados é para uma única pessoa)
+- Implementar uma tela de Cadastro de Frases
 - 
