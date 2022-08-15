@@ -34,6 +34,17 @@ C:\Cursos\CursosUdemy\ReactJs-Udemy\JavaScript\app01\src\Pages\AddDados
 **MVP**
 https://areadetransferencia.netlify.app/
 
+## Categorias:
+* Pacotes
+* Contas
+* Chegada
+* Vendas
+* Aluguel casa
+* Orientação
+* da Pousada
+* Orientação
+* Check-in
+* Mensalistas
 
 
 
