@@ -10,5 +10,5 @@ Esta é uma aplicação oferece ao usuário um conjunto de frases armazenadas em
 . Os dados virão pré cadastrados
 . Não haverá login
 
-
-
+### Versão:
+- Batizaremos como Versão 2.0.0 a implementação que for capaz de utilizar RichText ao invés de Textarea
