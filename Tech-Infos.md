@@ -42,7 +42,6 @@ https://areadetransferencia.netlify.app/
 * Aluguel casa
 * Orientação
 * da Pousada
-* Orientação
 * Check-in
 * Mensalistas
 
