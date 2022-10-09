@@ -5,4 +5,5 @@
 - Implementar um Login (apenas para treino - o banco de dados é para uma única pessoa)
 - Implementar uma tela de Cadastro de Frases
 - Como trocar o ícone no topo e o título da aplicação na aba (guia)
+- Um botão 'x' poderia ser acrescido, com a função de excluir o registro (frase)
 - 
